@@ -1,0 +1,1 @@
+En este caso no se debió modificar nada en el ide, pero se conectaron los periféricos como dictaba la consigna. Esto genero que al aumentar o disminuir la luz que incidía en el ldr hacia variar la misma salida. En lo datos recolectados del ide se puede notar una correlación lineal entre la entrada y la salida, se agrega un grafico generado por Python en la carpeta led_ldr.
